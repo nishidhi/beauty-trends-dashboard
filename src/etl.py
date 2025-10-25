@@ -83,7 +83,7 @@ def get_ingredient_map(conn: sqlite3.Connection) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Google Trends collection
+# Google Trends collection (batched to respect API rate limits)
 # ---------------------------------------------------------------------------
 
 def fetch_google_trends(
