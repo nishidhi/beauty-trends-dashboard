@@ -299,6 +299,7 @@ def load_reddit_to_db(conn: sqlite3.Connection, df: pd.DataFrame) -> int:
 
 # ---------------------------------------------------------------------------
 # Data cleaning and normalization
+# Handles deduplication, interpolation, and score normalization
 # ---------------------------------------------------------------------------
 
 def clean_and_normalize(df: pd.DataFrame, data_type: str = "trends") -> pd.DataFrame:
