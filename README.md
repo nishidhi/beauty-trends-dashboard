@@ -219,4 +219,4 @@ beauty-trends-dashboard/
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+This project is released under the MIT License. See [LICENSE](LICENSE) for details.
